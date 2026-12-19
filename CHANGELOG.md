@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.52] - 2026-12-19
+
+- Add Bunny Girl Maid Cecilia, Psyche (Aether), and Nil with portraits,
+  awakened level 50 and 60 stats, self imprints, and skill previews.
+- Add the Soul Weaver artifacts Covert Service and Dreamless Sleep.
+- Add Mission of the Stars for Ruiza and Donut-shaped Tube for Holiday
+  Yufine. Both offer 6–10 Speed and three skill choices.
+- Add Silent Floral Tribute for Requiem Roana (8–16% Effectiveness) and
+  A Piece of Cake for Bystander Hwayoung (7–14% Attack). Each has one skill
+  option. Equipment stats apply to builds. Skill effects are shown for reference.
+- Show skill notes in the optimizer and fix missing values for Haru and Renoa.
+  Damage previews use Psyche's base form and only the initial hit of Bunny Girl
+  Maid Cecilia's S3. Nil's Poison Mist stacks do not automatically add Attack.
+
 ## [0.1.51] - 2026-11-16
 
 - Add Mei Lin, Bunny Girl Great Detective Moro, and Bunny Girl Mafia Yufine
