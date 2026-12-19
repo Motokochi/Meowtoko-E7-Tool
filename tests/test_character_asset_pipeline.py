@@ -34,16 +34,19 @@ class CharacterAssetPipelineTests(unittest.TestCase):
         characters = _catalog_characters(
             root / "src/optimizer/data/character_data/character-source-v1.json",
             root / "src/optimizer/data/character_data/manual-heroes-v1.json",
-            {"c2186", "c5112", "c1192", "c1193", "c1191", "c2187", "c7016"},
+            {"c2186", "c5112", "c1192", "c1193", "c1191", "c2187", "c7016", "c5002", "c2188", "c1189"},
         )
 
         self.assertEqual(
             [
                 ("c2187", "Bunny Girl Great Detective Moro"),
                 ("c7016", "Bunny Girl Mafia Yufine"),
+                ("c5002", "Bunny Girl Maid Cecilia"),
                 ("c1192", "Haru"),
                 ("c2186", "Lisette"),
                 ("c1191", "Mei Lin"),
+                ("c1189", "Nil"),
+                ("c2188", "Psyche"),
                 ("c1193", "Renoa"),
                 ("c5112", "Uncharted Pioneer Politis"),
             ],

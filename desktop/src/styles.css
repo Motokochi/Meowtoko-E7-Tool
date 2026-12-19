@@ -1811,6 +1811,13 @@ select:disabled {
 }
 .optimizer-skill-list details > p { margin: 0 var(--space-4) var(--space-4); }
 
+.optimizer-skill-note {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
 .optimizer-validation-summary {
   margin: var(--space-2) 0 0;
   padding-left: var(--space-5);

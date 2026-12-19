@@ -72,7 +72,7 @@
         "defenseScaling": null,
         "speedScaling": null,
         "penetrationPercent": null,
-        "notes": "At the start of battle, gains 3 Focus, and has a {per(ps_refer)}% chance to grant indomitable to all allies for 1 turn. At the start of the turn, when the caster has a buff, dispels all debuffs from the caster and resets skill cooldown of Anchor Shot."
+        "notes": "At the start of battle, gains 3 Focus, and has a 70% chance to grant indomitable to all allies for 1 turn. At the start of the turn, when the caster has a buff, dispels all debuffs from the caster and resets skill cooldown of Anchor Shot."
       },
       "s3": {
         "canCrit": true,

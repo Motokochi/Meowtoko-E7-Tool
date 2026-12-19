@@ -1,0 +1,101 @@
+{
+  "schemaId": "meowtoko.manual-character-intake",
+  "schemaVersion": 1,
+  "status": "ready",
+  "sources": [
+    {
+      "label": "Installed Epic Seven 1.0.1053 catalog",
+      "url": null,
+      "collectedAt": "2026-12-19"
+    }
+  ],
+  "character": {
+    "name": "Psyche",
+    "gameCode": "c2188",
+    "releaseDate": "2026-12-10",
+    "rarity": 5,
+    "element": "Aether",
+    "class": "Knight",
+    "zodiac": "Cancer",
+    "baseStats": {
+      "level50FiveStarFullyAwakened": {
+        "attack": 636,
+        "health": 5838,
+        "defense": 585,
+        "speed": 95,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      },
+      "level60SixStarFullyAwakened": {
+        "attack": 794,
+        "health": 7332,
+        "defense": 767,
+        "speed": 95,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      }
+    },
+    "selfImprint": {
+      "stat": "Effect Resistance",
+      "grades": {
+        "B": 9.0,
+        "A": 14.0,
+        "S": 19.0,
+        "SS": 23.0,
+        "SSS": 27.0
+      }
+    },
+    "skills": {
+      "s1": {
+        "canCrit": true,
+        "targets": 3,
+        "attackRate": 0.6,
+        "power": 0.9,
+        "healthScaling": null,
+        "defenseScaling": 0.8,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "(Psyche) Attacks all enemies. Regardless of whether the attack hits, inflicts additional damage and up to 10% injuries. Damage dealt and additional damage increase proportional to the caster's Defense.\n(Transcendent) Attacks all enemies, inflicting up to 10% injuries, and increasing Combat Readiness of the caster by 20%. Damage dealt increases proportional to the caster's Defense.\nThe preview uses Psyche’s base form, including the additional damage from Defense."
+      },
+      "s2": {
+        "canCrit": false,
+        "targets": 0,
+        "attackRate": null,
+        "power": null,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "(Psyche) Decreases Combat Readiness increase effects of all Heroes by 100%. Converts all Soul generated during battle into Mana. At the end of someone's turn, when Mana is full, dispels all debuffs from the caster and grants an extra turn.\n(Transcendent) Attacks all enemies, absorbing some of the damage dealt as Health, and grants increased Speed (Greater) to the caster for 2 turns. Penetrates the target's Defense by 70%. Damage dealt increases proportional to the caster's Defense.\nThe preview treats this as a passive skill. It does not calculate the attack in Transcendent form."
+      },
+      "s3": {
+        "canCrit": false,
+        "targets": 0,
+        "attackRate": null,
+        "power": null,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "After dispelling all buffs from all enemies, has a 60% chance to inflict decreased Hit Chance for 2 turns and provoke for 1 turn. Ignores Effect Resistance. Fully recovers Health of the caster and grants transcendent for 4 turns."
+      }
+    },
+    "exclusiveEquipment": []
+  },
+  "artwork": {
+    "folder": "assets/characters/Psyche",
+    "files": {
+      "pose": "pose.webp",
+      "faceLarge": "face_l.webp",
+      "faceSmall": "face_s.webp",
+      "faceAlternate": "face_su.webp"
+    }
+  },
+  "notes": "Both awakened profiles and self imprint verified. Skill notes describe the limits of the damage preview. No build archetype assigned."
+}

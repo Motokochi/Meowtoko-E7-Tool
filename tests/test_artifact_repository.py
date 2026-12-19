@@ -97,8 +97,8 @@ class ArtifactRepositoryTests(unittest.TestCase):
         ):
             repository = load_bundled_artifact_repository()
 
-        self.assertEqual(289, len(repository))
-        self.assertEqual(289, len(repository.artifacts))
+        self.assertEqual(291, len(repository))
+        self.assertEqual(291, len(repository.artifacts))
         self.assertTrue(
             {artifact.artifact_id for artifact in self.catalog.artifacts}
             <= {artifact.artifact_id for artifact in repository.artifacts}
@@ -127,6 +127,8 @@ class ArtifactRepositoryTests(unittest.TestCase):
         for original in self.repository.artifacts:
             self.assertEqual(original, repository.get(original.artifact_id))
         expected = {
+            "efh30": ("Covert Service", ArtifactFlatStats(117, 988, 0)),
+            "efh31": ("Dreamless Sleep", ArtifactFlatStats(117, 988, 0)),
             "efw42": ("Custom-Made Power Anchor", ArtifactFlatStats(0, 988, 65)),
             "ef511": ("Land of Lingering Light", ArtifactFlatStats(195, 702, 0)),
             "efr34": ("Light and Darkness", ArtifactFlatStats(117, 988, 0)),

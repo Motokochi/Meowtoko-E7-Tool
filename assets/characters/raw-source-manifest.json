@@ -1,22 +1,22 @@
 {
   "schemaId": "e7hub.e7codex-character-assets",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T22:07:30Z",
+  "generatedAt": "2026-12-19T21:17:15Z",
   "source": {
     "site": "https://e7codex.com/",
     "assetBaseUrl": "https://e7codex.com/assets",
     "catalogPath": "src/optimizer/data/character_data/character-source-v1.json",
     "catalogSha256": "b41a7b8ab2805f1be42d15f53deac777deb83ee732bf9d56010ef2072846a7aa",
     "manualHeroesPath": "src/optimizer/data/character_data/manual-heroes-v1.json",
-    "manualHeroesSha256": "bb8fa3e72c4fd9a01bcacafcb4d95b4d1adc2a1370af1020d95233a837cdef95"
+    "manualHeroesSha256": "20c88fb681f58131640e6e4c66929027fc8a6bf961216c0699f774fb74b31349"
   },
   "summary": {
-    "characters": 393,
-    "expectedFiles": 1572,
-    "availableFiles": 1560,
+    "characters": 396,
+    "expectedFiles": 1584,
+    "availableFiles": 1572,
     "missingFiles": 12,
     "errorFiles": 0,
-    "totalBytes": 1959412654
+    "totalBytes": 1960082921
   },
   "characters": [
     {
@@ -3397,6 +3397,51 @@
           "width": 256,
           "height": 206,
           "path": "Bunny Girl Mafia Yufine/face_su.png"
+        }
+      }
+    },
+    {
+      "name": "Bunny Girl Maid Cecilia",
+      "code": "c5002",
+      "assetCode": "c5002",
+      "slug": "bunny-girl-maid-cecilia",
+      "folder": "Bunny Girl Maid Cecilia",
+      "files": {
+        "pose": {
+          "status": "available",
+          "sourceUrl": "https://www.hideoutgacha.com/images/epic-seven/characters/c5002_art.webp",
+          "bytes": 117362,
+          "sha256": "6ead5cd83c6f5d68d6bafe7cb14695581c00fd39f497280219716f18a71ba717",
+          "width": 964,
+          "height": 1400,
+          "path": "Bunny Girl Maid Cecilia/pose.webp"
+        },
+        "face_l": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c5002_l.png",
+          "bytes": 10465,
+          "sha256": "77c4152b511f4ef383a892850d498330e880e44c53b0acc47b9701fc5f8874a0",
+          "width": 222,
+          "height": 89,
+          "path": "Bunny Girl Maid Cecilia/face_l.png"
+        },
+        "face_s": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c5002_s.png",
+          "bytes": 8207,
+          "sha256": "7bcb965952abf92367cd98bb8961976066684ca3daeb3da4e96c04e047788863",
+          "width": 112,
+          "height": 112,
+          "path": "Bunny Girl Maid Cecilia/face_s.png"
+        },
+        "face_su": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c5002_su.png",
+          "bytes": 21577,
+          "sha256": "2395ca2304a70c17beb294525856335f38ada3318b14c24e388ff8a9e030f6b4",
+          "width": 436,
+          "height": 206,
+          "path": "Bunny Girl Maid Cecilia/face_su.png"
         }
       }
     },
@@ -12646,6 +12691,51 @@
       }
     },
     {
+      "name": "Nil",
+      "code": "c1189",
+      "assetCode": "c1189",
+      "slug": "nil",
+      "folder": "Nil",
+      "files": {
+        "pose": {
+          "status": "available",
+          "sourceUrl": "https://www.hideoutgacha.com/images/epic-seven/characters/c1189_art.webp",
+          "bytes": 207106,
+          "sha256": "177e5ba4efb334aee8990247cb3956dc720af4493f757e2d28d55de5ded81d1e",
+          "width": 1085,
+          "height": 1400,
+          "path": "Nil/pose.webp"
+        },
+        "face_l": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c1189_l.png",
+          "bytes": 11147,
+          "sha256": "372cb5835fb2a94eb48fc818a50f0d846060b6efc2712dc7672d8f0743a4cf1a",
+          "width": 222,
+          "height": 89,
+          "path": "Nil/face_l.png"
+        },
+        "face_s": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c1189_s.png",
+          "bytes": 8765,
+          "sha256": "002f34fa1956a0632d62a73289b4a09489776498eae3a2c8895d66a88075b1ee",
+          "width": 112,
+          "height": 112,
+          "path": "Nil/face_s.png"
+        },
+        "face_su": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c1189_su.png",
+          "bytes": 28345,
+          "sha256": "1e1ed2b8e9ac65507bdc8b41a3e4e838edc390682a7947f0350286fb9312bdf9",
+          "width": 436,
+          "height": 206,
+          "path": "Nil/face_su.png"
+        }
+      }
+    },
+    {
       "name": "Notos",
       "code": "c2181",
       "assetCode": "c2181",
@@ -13328,6 +13418,51 @@
           "height": 206,
           "path": "Politis/face_su.png",
           "sourceUrl": "https://e7codex.com/assets/c1112/face_c1112_su.png"
+        }
+      }
+    },
+    {
+      "name": "Psyche",
+      "code": "c2188",
+      "assetCode": "c2188",
+      "slug": "psyche",
+      "folder": "Psyche",
+      "files": {
+        "pose": {
+          "status": "available",
+          "sourceUrl": "https://www.hideoutgacha.com/images/epic-seven/characters/c2188_art.webp",
+          "bytes": 195752,
+          "sha256": "e5586e3374a363ec389f50215dd5fda1fda74cf56c34ebb36c56472d3962dfaf",
+          "width": 1188,
+          "height": 1400,
+          "path": "Psyche/pose.webp"
+        },
+        "face_l": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c2188_l.png",
+          "bytes": 12791,
+          "sha256": "d01d52034bab88d54504e1ab268cb677bdee971eb8a734bfdbda070bcac2b5c0",
+          "width": 222,
+          "height": 89,
+          "path": "Psyche/face_l.png"
+        },
+        "face_s": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c2188_s.png",
+          "bytes": 10050,
+          "sha256": "c3d1593d0103aaddb21dd3cf8c784a59898afc7b99bf0dbdd49abc7901af605e",
+          "width": 112,
+          "height": 112,
+          "path": "Psyche/face_s.png"
+        },
+        "face_su": {
+          "status": "available",
+          "sourceUrl": "game://epic7/1.0.1053/face/c2188_su.png",
+          "bytes": 38700,
+          "sha256": "278955e071c4c3811dd1fef4165ed95e18535cce8822a7b68791bb1aaa88ba09",
+          "width": 436,
+          "height": 206,
+          "path": "Psyche/face_su.png"
         }
       }
     },

@@ -1,0 +1,101 @@
+{
+  "schemaId": "meowtoko.manual-character-intake",
+  "schemaVersion": 1,
+  "status": "ready",
+  "sources": [
+    {
+      "label": "Installed Epic Seven 1.0.1053 catalog",
+      "url": null,
+      "collectedAt": "2026-12-19"
+    }
+  ],
+  "character": {
+    "name": "Nil",
+    "gameCode": "c1189",
+    "releaseDate": "2026-12-17",
+    "rarity": 5,
+    "element": "Earth",
+    "class": "Soul Weaver",
+    "zodiac": "Cancer",
+    "baseStats": {
+      "level50FiveStarFullyAwakened": {
+        "attack": 498,
+        "health": 4578,
+        "defense": 625,
+        "speed": 100,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      },
+      "level60SixStarFullyAwakened": {
+        "attack": 621,
+        "health": 6034,
+        "defense": 775,
+        "speed": 100,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      }
+    },
+    "selfImprint": {
+      "stat": "Health %",
+      "grades": {
+        "B": 7.0,
+        "A": 11.0,
+        "S": 15.0,
+        "SS": 18.0,
+        "SSS": 21.0
+      }
+    },
+    "skills": {
+      "s1": {
+        "canCrit": false,
+        "targets": 1,
+        "attackRate": 0.65,
+        "power": 1.0,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": 100.0,
+        "notes": "Attacks the enemy by firing poison and inflicts venom for 1 turn. Penetrates the target's Defense and cannot trigger a critical hit or a heavy blow.\nFor Soulburn, set the target count to the number of enemies."
+      },
+      "s2": {
+        "canCrit": false,
+        "targets": 0,
+        "attackRate": null,
+        "power": null,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "Poison mist will remain on all Heroes except for the caster throughout the battle. When someone's Attack decreases due to the poison mist effect, increases the caster's Attack by 250. Can stack up to 20 times.\nThe preview does not add Attack from Poison Mist stacks automatically."
+      },
+      "s3": {
+        "canCrit": false,
+        "targets": 3,
+        "attackRate": 1.0,
+        "power": 1.0,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": 100.0,
+        "notes": "After granting increased Effectiveness to the caster for 3 turns, attacks all enemies with a wave of venom, dispelling two buffs and inflicting fear for 2 turns. Penetrates the target's Defense and cannot trigger a critical hit or a heavy blow. Increases Combat Readiness of the caster by 50%."
+      }
+    },
+    "exclusiveEquipment": []
+  },
+  "artwork": {
+    "folder": "assets/characters/Nil",
+    "files": {
+      "pose": "pose.webp",
+      "faceLarge": "face_l.webp",
+      "faceSmall": "face_s.webp",
+      "faceAlternate": "face_su.webp"
+    }
+  },
+  "notes": "Both awakened profiles and self imprint verified. Skill notes describe the limits of the damage preview. No build archetype assigned."
+}

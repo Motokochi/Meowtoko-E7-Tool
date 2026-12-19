@@ -542,6 +542,7 @@ export function OptimizerBonusConfiguration({
                     )}
                   </div>
                 </div>
+                {skill.note && <p className="optimizer-skill-note">{skill.note}</p>}
                 {!damaging && (
                   <p className="optimizer-unavailable">
                     Hit type, target count and penetration do not apply to this source choice.

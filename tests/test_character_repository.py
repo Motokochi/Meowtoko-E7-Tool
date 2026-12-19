@@ -51,13 +51,14 @@ class CharacterRepositoryTests(unittest.TestCase):
         ):
             repository = load_bundled_character_repository()
 
-        self.assertEqual(393, len(repository))
-        self.assertEqual(393, len(repository.heroes))
-        self.assertEqual(786, sum(len(hero.base_profiles) for hero in repository.heroes))
+        self.assertEqual(396, len(repository))
+        self.assertEqual(396, len(repository.heroes))
+        self.assertEqual(792, sum(len(hero.base_profiles) for hero in repository.heroes))
         self.assertEqual(
             {hero.hero_id for hero in self.catalog.heroes}
             | {"hero.fribbels.lisette", "hero.fribbels.uncharted-pioneer-politis", "hero.fribbels.haru", "hero.fribbels.renoa",
-               "hero.fribbels.mei-lin", "hero.fribbels.bunny-girl-great-detective-moro", "hero.fribbels.bunny-girl-mafia-yufine"},
+               "hero.fribbels.mei-lin", "hero.fribbels.bunny-girl-great-detective-moro", "hero.fribbels.bunny-girl-mafia-yufine",
+               "hero.fribbels.bunny-girl-maid-cecilia", "hero.fribbels.psyche", "hero.fribbels.nil"},
             {hero.hero_id for hero in repository.heroes},
         )
 
@@ -94,7 +95,11 @@ class CharacterRepositoryTests(unittest.TestCase):
 
     def test_recent_heroes_have_both_awakened_profiles_and_self_imprints(self) -> None:
         repository = load_bundled_character_repository()
+        self.assertEqual("aether", repository.find_exact("Psyche").element)
         for code, name, expected, imprint_type, imprint_value in (
+            ("c5002", "Bunny Girl Maid Cecilia", ((498, 625, 4578, 100, 15), (621, 775, 6034, 100, 15)), "max_hp_rate", 0.21),
+            ("c2188", "Psyche", ((636, 585, 5838, 95, 15), (794, 767, 7332, 95, 15)), "res", 0.27),
+            ("c1189", "Nil", ((498, 625, 4578, 100, 15), (621, 775, 6034, 100, 15)), "max_hp_rate", 0.21),
             ("c1192", "Haru", ((775, 530, 5551, 102, 15), (966, 657, 7323, 102, 15)), "cri", 0.18),
             ("c1193", "Renoa", ((778, 486, 4221, 122, 19), (970, 603, 5299, 122, 27)), "def_rate", 0.21),
             ("c1191", "Mei Lin", ((968, 409, 4124, 121, 15), (1208, 508, 5178, 121, 15)), "att_rate", 0.21),

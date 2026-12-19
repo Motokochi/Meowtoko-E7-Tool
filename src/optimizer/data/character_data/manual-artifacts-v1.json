@@ -1,7 +1,7 @@
 {
   "schemaId": "meowtoko.manual-artifact-source",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "records": {
     "A Boss's Dignity": {
       "name": "A Boss's Dignity",
@@ -20,6 +20,23 @@
         "baseStats": "Installed game equip_stat main_stat and main_stat2 rows, rarity 1."
       }
     },
+    "Covert Service": {
+      "name": "Covert Service",
+      "code": "efh30",
+      "rarity": 5,
+      "role": "manauser",
+      "stats": {
+        "attack": 9,
+        "health": 76,
+        "defense": 0
+      },
+      "manual_source": {
+        "reviewedAt": "2026-12-19",
+        "gameVersion": "1.0.1053",
+        "identity": "Installed game equip_item, dic_data (show=y), and English text tables.",
+        "baseStats": "Installed game equip_stat main_stat and main_stat2 rows, rarity 1."
+      }
+    },
     "Custom-Made Power Anchor": {
       "name": "Custom-Made Power Anchor",
       "code": "efw42",
@@ -33,6 +50,23 @@
       "manual_source": {
         "reviewedAt": "2026-09-25",
         "gameVersion": "1.0.974",
+        "identity": "Installed game equip_item, dic_data (show=y), and English text tables.",
+        "baseStats": "Installed game equip_stat main_stat and main_stat2 rows, rarity 1."
+      }
+    },
+    "Dreamless Sleep": {
+      "name": "Dreamless Sleep",
+      "code": "efh31",
+      "rarity": 5,
+      "role": "manauser",
+      "stats": {
+        "attack": 9,
+        "health": 76,
+        "defense": 0
+      },
+      "manual_source": {
+        "reviewedAt": "2026-12-19",
+        "gameVersion": "1.0.1053",
         "identity": "Installed game equip_item, dic_data (show=y), and English text tables.",
         "baseStats": "Installed game equip_stat main_stat and main_stat2 rows, rarity 1."
       }

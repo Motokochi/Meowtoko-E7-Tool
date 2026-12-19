@@ -119,8 +119,8 @@ class OptimizerProfileDesktopServiceTests(unittest.TestCase):
     def test_bounded_catalog_projection_exposes_every_choice_without_raw_records(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             service = self._service(Path(directory))
-            self.assertEqual(393, len(service.characters.heroes))
-            self.assertEqual(289, len(service.artifacts.artifacts))
+            self.assertEqual(396, len(service.characters.heroes))
+            self.assertEqual(291, len(service.artifacts.artifacts))
             self.assertEqual(50, len(service.search_heroes("", 50)["results"]))
             self.assertEqual(50, len(service.search_artifacts("", 50)["results"]))
             for hero in service.characters.heroes:
@@ -196,7 +196,13 @@ class OptimizerProfileDesktopServiceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             user_data = Path(directory)
             service = self._service(user_data)
-            for name, artifact_name in (("Haru", "Custom-Made Power Anchor"), ("Renoa", "Sorrow of the Rose")):
+            for name, artifact_name in (
+                ("Haru", "Custom-Made Power Anchor"),
+                ("Renoa", "Sorrow of the Rose"),
+                ("Bunny Girl Maid Cecilia", "Covert Service"),
+                ("Psyche", "A Boss's Dignity"),
+                ("Nil", "Dreamless Sleep"),
+            ):
                 with self.subTest(hero=name):
                     hero_id = service.search_heroes(name, 1)["results"][0]["heroId"]
                     artifact = service.search_artifacts(artifact_name, 1)["results"][0]
@@ -207,6 +213,10 @@ class OptimizerProfileDesktopServiceTests(unittest.TestCase):
 
     def test_new_exclusive_equipment_stats_and_skill_choices_survive_restart(self) -> None:
         expected = (
+            ("Ruiza", "Mission of the Stars", "speed", 6, 10, 3),
+            ("Holiday Yufine", "Donut-shaped Tube", "speed", 6, 10, 3),
+            ("Requiem Roana", "Silent Floral Tribute", "effectiveness_percent", 8, 16, 1),
+            ("Bystander Hwayoung", "A Piece of Cake", "attack_percent", 7, 14, 1),
             ("Young Senya", "It's Senya's", "health_percent", 7, 14, 3),
             ("Argent Waves Hwayoung", "Wake of Courage", "attack_percent", 7, 14, 3),
             ("Desert Jewel Basar", "Solar Blessing", "effect_resistance_percent", 8, 16, 1),

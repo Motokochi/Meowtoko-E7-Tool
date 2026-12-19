@@ -78,14 +78,14 @@ class HeroModifierRepositoryTests(unittest.TestCase):
     def test_all_bundled_records_map_offline_with_stable_identity_and_complete_type_coverage(self) -> None:
         with patch.object(socket, "create_connection", side_effect=AssertionError("network forbidden")):
             repository = load_bundled_hero_modifier_repository()
-        self.assertEqual(393, len(repository.character_repository.heroes))
-        self.assertEqual(139, len(repository.exclusive_equipment))
+        self.assertEqual(396, len(repository.character_repository.heroes))
+        self.assertEqual(143, len(repository.exclusive_equipment))
         self.assertEqual(
             tuple(sorted(item.equipment_id for item in repository.exclusive_equipment)),
             tuple(item.equipment_id for item in repository.exclusive_equipment),
         )
         self.assertEqual(
-            139,
+            143,
             len({item.equipment_id.casefold() for item in repository.exclusive_equipment}),
         )
 
@@ -102,7 +102,9 @@ class HeroModifierRepositoryTests(unittest.TestCase):
             if equipment is not None:
                 ee_types[equipment.source_stat_type] += 1
                 self.assertEqual(hero.hero_id, equipment.hero_id)
-                expected_options = 1 if hero.name in {"Desert Jewel Basar", "Monarch of the Sword Iseria"} else EXCLUSIVE_EQUIPMENT_SKILL_OPTION_COUNT
+                expected_options = 1 if hero.name in {
+                    "Desert Jewel Basar", "Monarch of the Sword Iseria", "Requiem Roana", "Bystander Hwayoung",
+                } else EXCLUSIVE_EQUIPMENT_SKILL_OPTION_COUNT
                 self.assertEqual(expected_options, len(equipment.skill_options))
         self.assertEqual(
             {
@@ -114,21 +116,21 @@ class HeroModifierRepositoryTests(unittest.TestCase):
                 "def": 9,
                 "def_rate": 14,
                 "max_hp": 22,
-                "max_hp_rate": 56,
-                "res": 27,
+                "max_hp_rate": 58,
+                "res": 28,
             },
             dict(devotion_types),
         )
         self.assertEqual(
             {
-                ("B", "A", "S", "SS", "SSS"): 215,
+                ("B", "A", "S", "SS", "SSS"): 218,
                 ("C", "B", "A", "S", "SS", "SSS"): 71,
                 ("D", "C", "B", "A", "S", "SS", "SSS"): 107,
             },
             dict(grade_shapes),
         )
         self.assertEqual(
-            {"acc": 25, "att_rate": 34, "cri": 21, "def_rate": 3, "max_hp_rate": 19, "res": 6, "speed": 31},
+            {"acc": 26, "att_rate": 35, "cri": 21, "def_rate": 3, "max_hp_rate": 19, "res": 6, "speed": 33},
             dict(ee_types),
         )
 

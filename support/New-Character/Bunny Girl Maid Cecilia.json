@@ -1,0 +1,101 @@
+{
+  "schemaId": "meowtoko.manual-character-intake",
+  "schemaVersion": 1,
+  "status": "ready",
+  "sources": [
+    {
+      "label": "Installed Epic Seven 1.0.1053 catalog",
+      "url": null,
+      "collectedAt": "2026-12-19"
+    }
+  ],
+  "character": {
+    "name": "Bunny Girl Maid Cecilia",
+    "gameCode": "c5002",
+    "releaseDate": "2026-11-26",
+    "rarity": 5,
+    "element": "Earth",
+    "class": "Soul Weaver",
+    "zodiac": "Cancer",
+    "baseStats": {
+      "level50FiveStarFullyAwakened": {
+        "attack": 498,
+        "health": 4578,
+        "defense": 625,
+        "speed": 100,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      },
+      "level60SixStarFullyAwakened": {
+        "attack": 621,
+        "health": 6034,
+        "defense": 775,
+        "speed": 100,
+        "criticalHitChance": 15.0,
+        "criticalHitDamage": 150.0,
+        "dualAttackChance": 3.0,
+        "effectiveness": 0,
+        "effectResistance": 0
+      }
+    },
+    "selfImprint": {
+      "stat": "Health %",
+      "grades": {
+        "B": 7.0,
+        "A": 11.0,
+        "S": 15.0,
+        "SS": 18.0,
+        "SSS": 21.0
+      }
+    },
+    "skills": {
+      "s1": {
+        "canCrit": true,
+        "targets": 1,
+        "attackRate": 1.0,
+        "power": 1.0,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "Attacks the enemy with a huge knife, and recovers Health of all allies proportional to the caster's max Health. When it is the caster's turn, gains 20 Fighting Spirit."
+      },
+      "s2": {
+        "canCrit": false,
+        "targets": 0,
+        "attackRate": null,
+        "power": null,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "When an ally's Health decreases, gains Fighting Spirit proportional to the amount decreased. At the end of someone's turn, when Fighting Spirit is 50 or more, increases Combat Readiness of the caster by 35%, and when Fighting Spirit is full, dispels all debuffs from the caster and resets skill cooldowns."
+      },
+      "s3": {
+        "canCrit": true,
+        "targets": 3,
+        "attackRate": 1.2,
+        "power": 1.0,
+        "healthScaling": null,
+        "defenseScaling": null,
+        "speedScaling": null,
+        "penetrationPercent": null,
+        "notes": "Attacks all enemies, dispelling two buffs before decreasing Combat Readiness by an amount between 20% and 40%. Consumes all Fighting Spirit. Increases Combat Readiness of the caster by 50%. Regardless of whether the attack hits, deals additional damage proportional to the caster's max Health, and increases additional damage proportional to the amount of consumed Fighting Spirit.\nThe preview includes only the initial hit. The additional damage depends on max Health and Fighting Spirit."
+      }
+    },
+    "exclusiveEquipment": []
+  },
+  "artwork": {
+    "folder": "assets/characters/Bunny Girl Maid Cecilia",
+    "files": {
+      "pose": "pose.webp",
+      "faceLarge": "face_l.webp",
+      "faceSmall": "face_s.webp",
+      "faceAlternate": "face_su.webp"
+    }
+  },
+  "notes": "Both awakened profiles and self imprint verified. Skill notes describe the limits of the damage preview. No build archetype assigned."
+}

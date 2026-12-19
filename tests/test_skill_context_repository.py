@@ -112,10 +112,10 @@ class SkillContextRepositoryTests(unittest.TestCase):
     def test_all_skill_records_and_source_options_map_offline_with_stable_identity(self) -> None:
         with patch.object(socket, "create_connection", side_effect=AssertionError("network forbidden")):
             repository = load_bundled_skill_context_repository()
-        self.assertEqual(1179, len(repository.records))
-        self.assertEqual(211, len(repository.source_options))
+        self.assertEqual(1188, len(repository.records))
+        self.assertEqual(214, len(repository.source_options))
         self.assertEqual(
-            211,
+            214,
             len({option.option_id.casefold() for option in repository.source_options}),
         )
         self.assertEqual(
@@ -146,33 +146,33 @@ class SkillContextRepositoryTests(unittest.TestCase):
             for option in record.options:
                 heroes_with_options.add(option.hero_id)
                 option_field_counts.update(option.raw_source.keys())
-        self.assertEqual(1179, field_counts["hitTypes"])
-        self.assertEqual(1179, field_counts["options"])
-        self.assertEqual(850, field_counts["rate"])
-        self.assertEqual(850, field_counts["pow"])
-        self.assertEqual(846, field_counts["targets"])
-        self.assertEqual(62, field_counts["penetration"])
-        self.assertEqual(93, field_counts["note"])
+        self.assertEqual(1188, field_counts["hitTypes"])
+        self.assertEqual(1188, field_counts["options"])
+        self.assertEqual(855, field_counts["rate"])
+        self.assertEqual(855, field_counts["pow"])
+        self.assertEqual(851, field_counts["targets"])
+        self.assertEqual(64, field_counts["penetration"])
+        self.assertEqual(102, field_counts["note"])
         self.assertEqual(144, field_counts["selfHpScaling"])
-        self.assertEqual(40, field_counts["selfDefScaling"])
+        self.assertEqual(41, field_counts["selfDefScaling"])
         self.assertEqual(47, field_counts["selfSpdScaling"])
         self.assertEqual(2, field_counts["extraSelfAtkScaling"])
-        self.assertEqual(1, field_counts["extraSelfDefScaling"])
+        self.assertEqual(2, field_counts["extraSelfDefScaling"])
         self.assertEqual(2, field_counts["increasedValue"])
         self.assertEqual(1, field_counts["cdmgIncrease"])
-        self.assertEqual({1: 641, 2: 9, 3: 196}, dict(target_counts))
+        self.assertEqual({1: 643, 2: 9, 3: 199}, dict(target_counts))
         self.assertEqual({0.2, 0.3, 0.5, 0.6, 0.7, 0.8, 1}, set(penetration_values))
         self.assertEqual(
             {"hit.critical", "hit.crushing", "hit.normal", "hit.miss"},
             set(hit_counts),
         )
-        self.assertEqual(144, len(heroes_with_options))
+        self.assertEqual(146, len(heroes_with_options))
         self.assertEqual(2, maximum_options)
-        self.assertEqual(211, option_field_counts["name"])
-        self.assertEqual(211, option_field_counts["rate"])
-        self.assertEqual(211, option_field_counts["pow"])
-        self.assertEqual(122, option_field_counts["targets"])
-        self.assertEqual(170, option_field_counts["selfHpScaling"])
+        self.assertEqual(214, option_field_counts["name"])
+        self.assertEqual(214, option_field_counts["rate"])
+        self.assertEqual(214, option_field_counts["pow"])
+        self.assertEqual(123, option_field_counts["targets"])
+        self.assertEqual(173, option_field_counts["selfHpScaling"])
         self.assertEqual(39, option_field_counts["selfAtkScaling"])
         self.assertEqual(8, option_field_counts["selfDefScaling"])
         self.assertTrue(all(not option.is_damaging for option in self.repository.source_options))
@@ -194,6 +194,27 @@ class SkillContextRepositoryTests(unittest.TestCase):
         self.assertFalse(moro[1].is_damaging)
         for skill in (*mei, *yufine, *moro):
             self.assertNotIn("{", skill.raw_source["note"])
+
+    def test_cecilia_psyche_and_nil_skill_sources(self) -> None:
+        cecilia = self.repository.skills_for(self._hero_id("Bunny Girl Maid Cecilia"))
+        self.assertEqual([0.07, 0.17], [o.raw_source["selfHpScaling"] for o in cecilia[0].options])
+        self.assertEqual((1.2, 3), (cecilia[2].rate, cecilia[2].target_count))
+        self.assertIn("only the initial hit", cecilia[2].note)
+        psyche = self.repository.skills_for(self._hero_id("Psyche"))
+        self.assertEqual((0.6, 0.9, 3), (psyche[0].rate, psyche[0].power, psyche[0].target_count))
+        self.assertEqual(0.8, psyche[0].self_defense_scaling)
+        self.assertEqual(1.5, psyche[0].extra_self_defense_scaling)
+        self.assertFalse(psyche[1].is_damaging)
+        self.assertFalse(psyche[2].is_damaging)
+        self.assertIn("Transcendent", psyche[1].note)
+        nil = self.repository.skills_for(self._hero_id("Nil"))
+        self.assertIn("250", nil[1].note)
+        for attack in (nil[0], nil[2]):
+            self.assertEqual(1, attack.penetration)
+            self.assertEqual((SkillHitType.NORMAL, SkillHitType.MISS), attack.hit_types)
+        for skill in self.repository.records:
+            if skill.note:
+                self.assertNotIn("{", skill.note)
 
     def test_sparse_non_damaging_and_missing_target_records_remain_explicit(self) -> None:
         achates_s2 = self.repository.get(self._hero_id("Achates"), SkillSlot.S2)

@@ -1,7 +1,7 @@
 {
   "schemaId": "meowtoko.manual-hero-source",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "records": {
     "Lisette": {
       "_id": "lisette",
@@ -261,7 +261,7 @@
         "S2": {
           "hitTypes": [],
           "options": [],
-          "note": "At the start of battle, gains 3 Focus, and has a {per(ps_refer)}% chance to grant indomitable to all allies for 1 turn. At the start of the turn, when the caster has a buff, dispels all debuffs from the caster and resets skill cooldown of Anchor Shot."
+          "note": "At the start of battle, gains 3 Focus, and has a 70% chance to grant indomitable to all allies for 1 turn. At the start of the turn, when the caster has a buff, dispels all debuffs from the caster and resets skill cooldown of Anchor Shot."
         },
         "S3": {
           "hitTypes": [
@@ -360,7 +360,7 @@
         "S3": {
           "hitTypes": [],
           "options": [],
-          "note": "Increases Combat Readiness of all allies by {per(sk_eff_value1)}%, and grants two Dirge Bullets to the caster."
+          "note": "Increases Combat Readiness of all allies by 40%, and grants three Dirge Bullets to the caster."
         }
       },
       "ex_equip": [],
@@ -639,6 +639,295 @@
         "buildData": "Intentionally omitted pending reviewed build evidence.",
         "artwork": "Face PNGs match the installed game byte-for-byte. Rendered poses retrieved through the existing E7 Codex artwork workflow; dimensions, transparency, and appearance reviewed."
       }
+    },
+    "Bunny Girl Maid Cecilia": {
+      "_id": "bunny-girl-maid-cecilia",
+      "name": "Bunny Girl Maid Cecilia",
+      "code": "c5002",
+      "attribute": "wind",
+      "role": "manauser",
+      "rarity": 5,
+      "zodiac": "crab",
+      "assets": {
+        "icon": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5002_s.png",
+        "thumbnail": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5002_s.png",
+        "image": "https://www.hideoutgacha.com/images/epic-seven/characters/c5002_art.webp"
+      },
+      "calculatedStatus": {
+        "lv50FiveStarFullyAwakened": {
+          "atk": 498,
+          "hp": 4578,
+          "def": 625,
+          "spd": 100,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        },
+        "lv60SixStarFullyAwakened": {
+          "atk": 621,
+          "hp": 6034,
+          "def": 775,
+          "spd": 100,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        }
+      },
+      "self_devotion": {
+        "type": "max_hp_rate",
+        "grades": {
+          "B": 0.07,
+          "A": 0.11,
+          "S": 0.15,
+          "SS": 0.18,
+          "SSS": 0.21
+        }
+      },
+      "skills": {
+        "S1": {
+          "hitTypes": [
+            "crit",
+            "crushing",
+            "normal",
+            "miss"
+          ],
+          "options": [
+            {
+              "name": "S1 heal",
+              "pow": 0,
+              "rate": 0,
+              "selfHpScaling": 0.07
+            },
+            {
+              "name": "S1 Soulburn heal",
+              "pow": 0,
+              "rate": 0,
+              "selfHpScaling": 0.17
+            }
+          ],
+          "note": "Attacks the enemy with a huge knife, and recovers Health of all allies proportional to the caster's max Health. When it is the caster's turn, gains 20 Fighting Spirit.",
+          "rate": 1.0,
+          "pow": 1.0,
+          "targets": 1
+        },
+        "S2": {
+          "hitTypes": [],
+          "options": [],
+          "note": "When an ally's Health decreases, gains Fighting Spirit proportional to the amount decreased. At the end of someone's turn, when Fighting Spirit is 50 or more, increases Combat Readiness of the caster by 35%, and when Fighting Spirit is full, dispels all debuffs from the caster and resets skill cooldowns."
+        },
+        "S3": {
+          "hitTypes": [
+            "crit",
+            "crushing",
+            "normal",
+            "miss"
+          ],
+          "options": [],
+          "note": "Attacks all enemies, dispelling two buffs before decreasing Combat Readiness by an amount between 20% and 40%. Consumes all Fighting Spirit. Increases Combat Readiness of the caster by 50%. Regardless of whether the attack hits, deals additional damage proportional to the caster's max Health, and increases additional damage proportional to the amount of consumed Fighting Spirit.\nThe preview includes only the initial hit. The additional damage depends on max Health and Fighting Spirit.",
+          "rate": 1.2,
+          "pow": 1.0,
+          "targets": 3
+        }
+      },
+      "ex_equip": [],
+      "manual_source": {
+        "reviewedAt": "2026-12-19",
+        "gameVersion": "1.0.1053",
+        "identity": "Installed game character_player, dic_data, and English text tables; Journal show=y.",
+        "baseStats": "Existing game-stat formula with current zodiac_stone_2; both profiles cross-checked against the existing additions.",
+        "selfImprint": "Installed game devotion_skill table.",
+        "skillMultipliers": "Installed game skill_player and cs_player tables. Base skill damage only; conditional effects are documented separately.",
+        "buildData": "Intentionally omitted pending reviewed build evidence.",
+        "artwork": "Face icons from the installed game. Full portrait from Hideout Guides."
+      }
+    },
+    "Psyche": {
+      "_id": "psyche",
+      "name": "Psyche",
+      "code": "c2188",
+      "attribute": "aether",
+      "role": "knight",
+      "rarity": 5,
+      "zodiac": "crab",
+      "assets": {
+        "icon": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2188_s.png",
+        "thumbnail": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2188_s.png",
+        "image": "https://www.hideoutgacha.com/images/epic-seven/characters/c2188_art.webp"
+      },
+      "calculatedStatus": {
+        "lv50FiveStarFullyAwakened": {
+          "atk": 636,
+          "hp": 5838,
+          "def": 585,
+          "spd": 95,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        },
+        "lv60SixStarFullyAwakened": {
+          "atk": 794,
+          "hp": 7332,
+          "def": 767,
+          "spd": 95,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        }
+      },
+      "self_devotion": {
+        "type": "res",
+        "grades": {
+          "B": 0.09,
+          "A": 0.14,
+          "S": 0.19,
+          "SS": 0.23,
+          "SSS": 0.27
+        }
+      },
+      "skills": {
+        "S1": {
+          "hitTypes": [
+            "crit",
+            "crushing",
+            "normal",
+            "miss"
+          ],
+          "options": [],
+          "note": "(Psyche) Attacks all enemies. Regardless of whether the attack hits, inflicts additional damage and up to 10% injuries. Damage dealt and additional damage increase proportional to the caster's Defense.\n(Transcendent) Attacks all enemies, inflicting up to 10% injuries, and increasing Combat Readiness of the caster by 20%. Damage dealt increases proportional to the caster's Defense.\nThe preview uses Psyche’s base form, including the additional damage from Defense.",
+          "rate": 0.6,
+          "pow": 0.9,
+          "targets": 3,
+          "selfDefScaling": 0.8,
+          "extraSelfDefScaling": 1.5
+        },
+        "S2": {
+          "hitTypes": [],
+          "options": [],
+          "note": "(Psyche) Decreases Combat Readiness increase effects of all Heroes by 100%. Converts all Soul generated during battle into Mana. At the end of someone's turn, when Mana is full, dispels all debuffs from the caster and grants an extra turn.\n(Transcendent) Attacks all enemies, absorbing some of the damage dealt as Health, and grants increased Speed (Greater) to the caster for 2 turns. Penetrates the target's Defense by 70%. Damage dealt increases proportional to the caster's Defense.\nThe preview treats this as a passive skill. It does not calculate the attack in Transcendent form."
+        },
+        "S3": {
+          "hitTypes": [],
+          "options": [
+            {
+              "name": "S3 heal",
+              "pow": 0,
+              "rate": 0,
+              "selfHpScaling": 1,
+              "targets": 0
+            }
+          ],
+          "note": "After dispelling all buffs from all enemies, has a 60% chance to inflict decreased Hit Chance for 2 turns and provoke for 1 turn. Ignores Effect Resistance. Fully recovers Health of the caster and grants transcendent for 4 turns."
+        }
+      },
+      "ex_equip": [],
+      "manual_source": {
+        "reviewedAt": "2026-12-19",
+        "gameVersion": "1.0.1053",
+        "identity": "Installed game character_player, dic_data, and English text tables; Journal show=y.",
+        "baseStats": "Existing game-stat formula with current zodiac_stone_2; both profiles cross-checked against the existing additions.",
+        "selfImprint": "Installed game devotion_skill table.",
+        "skillMultipliers": "Installed game skill_player and cs_player tables. Base skill damage only; conditional effects are documented separately.",
+        "buildData": "Intentionally omitted pending reviewed build evidence.",
+        "artwork": "Face icons from the installed game. Full portrait from Hideout Guides."
+      }
+    },
+    "Nil": {
+      "_id": "nil",
+      "name": "Nil",
+      "code": "c1189",
+      "attribute": "wind",
+      "role": "manauser",
+      "rarity": 5,
+      "zodiac": "crab",
+      "assets": {
+        "icon": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1189_s.png",
+        "thumbnail": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1189_s.png",
+        "image": "https://www.hideoutgacha.com/images/epic-seven/characters/c1189_art.webp"
+      },
+      "calculatedStatus": {
+        "lv50FiveStarFullyAwakened": {
+          "atk": 498,
+          "hp": 4578,
+          "def": 625,
+          "spd": 100,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        },
+        "lv60SixStarFullyAwakened": {
+          "atk": 621,
+          "hp": 6034,
+          "def": 775,
+          "spd": 100,
+          "chc": 0.15,
+          "chd": 1.5,
+          "dac": 0.03,
+          "eff": 0,
+          "efr": 0
+        }
+      },
+      "self_devotion": {
+        "type": "max_hp_rate",
+        "grades": {
+          "B": 0.07,
+          "A": 0.11,
+          "S": 0.15,
+          "SS": 0.18,
+          "SSS": 0.21
+        }
+      },
+      "skills": {
+        "S1": {
+          "hitTypes": [
+            "normal",
+            "miss"
+          ],
+          "options": [],
+          "note": "Attacks the enemy by firing poison and inflicts venom for 1 turn. Penetrates the target's Defense and cannot trigger a critical hit or a heavy blow.\nFor Soulburn, set the target count to the number of enemies.",
+          "rate": 0.65,
+          "pow": 1.0,
+          "targets": 1,
+          "penetration": 1.0
+        },
+        "S2": {
+          "hitTypes": [],
+          "options": [],
+          "note": "Poison mist will remain on all Heroes except for the caster throughout the battle. When someone's Attack decreases due to the poison mist effect, increases the caster's Attack by 250. Can stack up to 20 times.\nThe preview does not add Attack from Poison Mist stacks automatically."
+        },
+        "S3": {
+          "hitTypes": [
+            "normal",
+            "miss"
+          ],
+          "options": [],
+          "note": "After granting increased Effectiveness to the caster for 3 turns, attacks all enemies with a wave of venom, dispelling two buffs and inflicting fear for 2 turns. Penetrates the target's Defense and cannot trigger a critical hit or a heavy blow. Increases Combat Readiness of the caster by 50%.",
+          "rate": 1.0,
+          "pow": 1.0,
+          "targets": 3,
+          "penetration": 1.0
+        }
+      },
+      "ex_equip": [],
+      "manual_source": {
+        "reviewedAt": "2026-12-19",
+        "gameVersion": "1.0.1053",
+        "identity": "Installed game character_player, dic_data, and English text tables; Journal show=y.",
+        "baseStats": "Existing game-stat formula with current zodiac_stone_2; both profiles cross-checked against the existing additions.",
+        "selfImprint": "Installed game devotion_skill table.",
+        "skillMultipliers": "Installed game skill_player and cs_player tables. Base skill damage only; conditional effects are documented separately.",
+        "buildData": "Intentionally omitted pending reviewed build evidence.",
+        "artwork": "Face icons from the installed game. Full portrait from Hideout Guides."
+      }
     }
   },
   "exclusiveEquipment": {
@@ -767,6 +1056,88 @@
           {
             "skill": 2,
             "description": "At the start of battle and at the end of the turn, grants counterattack to the caster for 1 turn."
+          }
+        ]
+      }
+    ],
+    "c1180": [
+      {
+        "code": "exc118001",
+        "name": "Mission of the Stars",
+        "stat": {
+          "type": "speed",
+          "value": 6,
+          "maxDisplayValue": 10
+        },
+        "skillOptions": [
+          {
+            "skill": 2,
+            "description": "When using Deflection, decreases Combat Readiness by an additional 5%."
+          },
+          {
+            "skill": 2,
+            "description": "When using Deflection, grants a barrier (proportional to level) to the caster for 2 turns."
+          },
+          {
+            "skill": 3,
+            "description": "When using Demolition, inflicts decreased Speed for 2 turns. (Inflicts before laceration)"
+          }
+        ]
+      }
+    ],
+    "c5016": [
+      {
+        "code": "exc501601",
+        "name": "Donut-shaped Tube",
+        "stat": {
+          "type": "speed",
+          "value": 6,
+          "maxDisplayValue": 10
+        },
+        "skillOptions": [
+          {
+            "skill": 2,
+            "description": "With Let's Eat Together!'s Evasion increase effect, increases Evasion by an additional 15%."
+          },
+          {
+            "skill": 3,
+            "description": "When using Yufine's ☆ Special, grants immunity to all allies for 2 turns."
+          },
+          {
+            "skill": 3,
+            "description": "When using Yufine's ☆ Special, increases Combat Readiness by an additional 5%."
+          }
+        ]
+      }
+    ],
+    "c2102": [
+      {
+        "code": "exc210201",
+        "name": "Silent Floral Tribute",
+        "stat": {
+          "type": "acc",
+          "value": 0.08
+        },
+        "skillOptions": [
+          {
+            "skill": 2,
+            "description": "At the start of the turn, grants skill nullifier once to the caster and the foremost ally except for the caster."
+          }
+        ]
+      }
+    ],
+    "c2128": [
+      {
+        "code": "exc212801",
+        "name": "A Piece of Cake",
+        "stat": {
+          "type": "att_rate",
+          "value": 0.07
+        },
+        "skillOptions": [
+          {
+            "skill": 3,
+            "description": "When using Sura: Reave the Skies, penetrates the target's Defense by 40%."
           }
         ]
       }

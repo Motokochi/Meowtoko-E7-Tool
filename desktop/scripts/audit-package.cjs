@@ -208,8 +208,8 @@ assert.equal(
   'Packaged artwork manifest drifted from the repository-optimized source.',
 );
 assert.deepEqual(characterArtworkManifest, repositoryArtworkManifest);
-assert.equal(characterArtworkManifest.summary.characters, 393);
-assert.equal(characterArtworkManifest.summary.availableFiles, 1560);
+assert.equal(characterArtworkManifest.summary.characters, 396);
+assert.equal(characterArtworkManifest.summary.availableFiles, 1572);
 assert.equal(characterArtworkManifest.summary.missingFiles, 12);
 assert.equal(characterArtworkManifest.summary.errorFiles, 0);
 assert.equal(
@@ -529,15 +529,8 @@ const expectedDataHashes = new Map([
   ['character-catalog-v1.json', new Set(['bfeac97701bad6147665ef905168eedfe5e218d1941eaaf5d2b47edf50ccd4a6'])],
   ['character-source-v1.json', new Set(['b41a7b8ab2805f1be42d15f53deac777deb83ee732bf9d56010ef2072846a7aa'])],
   ['character-validation-v1.json', new Set(['048e99aa2d99fdf02505edcd9c6fd247aa0c5825fd1abc07c913dfa614c15ebe'])],
-  ['manual-heroes-v1.json', new Set([
-    '697d31bfcbe6c398dc2bcd7422eb46051aa1ccca4ffbba688345ded51d1600f9',
-    '3eb128a0100c9776124486108bbddc366156fa338542068b1413655849406e87',
-    '9f72aac8a6efda731c1ec896bbd422e5e5f7e3b77ef7aaf2435bf2c92fa70352',
-    'a305edb64a833bf7d66dd0c3394867fe08b2ecaa30833e0553588d4e351921a8',
-    'f3dda1089754e60fb1d20f513069a42773e87855a88c8330b7b0bca722913e0a',
-    'bb8fa3e72c4fd9a01bcacafcb4d95b4d1adc2a1370af1020d95233a837cdef95',
-  ])],
-  ['manual-artifacts-v1.json', new Set(['1b6682a6def45b2d98974c7dd4e4d5c42b47ad388540018ba0d1ee2617c010ab'])],
+  ['manual-heroes-v1.json', new Set(['20c88fb681f58131640e6e4c66929027fc8a6bf961216c0699f774fb74b31349'])],
+  ['manual-artifacts-v1.json', new Set(['50e5e953ec0350997da6a03e55e8f292ae7981a137151b228bf965af9b9c3f33'])],
   ['manifest-v1.json', new Set(['5dd39b4fae32380bb3c5345a8590b7e5ac7b78abd6e5272b2bde6211624947ae'])],
   ['source/artifactdata.json', new Set(['ed1bb666ae7465560fbc1a163000966821174b0a48be826b28da16021f463ac0'])],
   ['source/herodata.json', new Set(['a5ed0b641e578a2b290b75d6f75a866a93b91e40c1064a4f1a264630a745c349'])],

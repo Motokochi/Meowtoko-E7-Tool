@@ -98,6 +98,7 @@ test('renders every bonus-stat source and independent skill context in the modal
   assert.match(markup, /13 supported/);
   assert.match(markup, /Target Defense/);
   assert.match(markup, /non-damaging/);
+  assert.match(markup, /Heal context/);
   assert.match(markup, /Limit-break effects are unavailable/);
   assert.equal((markup.match(/<details/g) ?? []).length, 3);
 });

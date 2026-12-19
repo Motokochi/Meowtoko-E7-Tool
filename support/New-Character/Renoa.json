@@ -83,7 +83,7 @@
         "defenseScaling": null,
         "speedScaling": null,
         "penetrationPercent": null,
-        "notes": "Increases Combat Readiness of all allies by {per(sk_eff_value1)}%, and grants two Dirge Bullets to the caster."
+        "notes": "Increases Combat Readiness of all allies by 40%, and grants three Dirge Bullets to the caster."
       }
     },
     "exclusiveEquipment": []
